@@ -56,7 +56,7 @@ const cuerpos = document.querySelector('#Cuerpo');
 formulario.addEventListener('submit', (datos) => { //Evento que se activa al enviar el formulario
     datos.preventDefault();
 
-    let valorNullTitulos = (titulos.value == "") ? true : false, valorNullCuerpos = (cuerpos.value == "") ? true : false; //Utilizamos un operador ternario para validar si los campos estan vacios
+    let valorNullTitulos = (titulos.value.trim() == "") ? true : false, valorNullCuerpos = (cuerpos.value.trim() == "") ? true : false; //Utilizamos un operador ternario para validar si los campos estan vacios
 
     if (valorNullTitulos && valorNullCuerpos ){ //Condicion que valida si ambos campos estan vacios
         titulos.classList.add('error'); //Agregamos la clase error a los dos campos
